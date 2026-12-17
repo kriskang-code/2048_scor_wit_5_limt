@@ -38,7 +38,7 @@
 
   function setUI(ms) {
     const el = ensureTimerUI();
-    el.textContent = `下一次自动移动在: ${(ms / 1000).toFixed(1)}s`;
+    el.textContent = `Next Move on: ${(ms / 1000).toFixed(1)}s`;
   }
 
   function reset() {
